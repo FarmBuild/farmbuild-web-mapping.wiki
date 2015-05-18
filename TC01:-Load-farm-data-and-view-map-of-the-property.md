@@ -32,3 +32,11 @@ _**Expected Result:**_
 2- Farm is centred and view is zoomed to the farm's boundary, displaying paddocks.
  
 3- Edit options available within drop down- farm boundaries and paddocks or none options
+
+_**Step 3:**_
+
+Attempt to upload an invalid file
+
+_**Expected Result:**_
+
+1- Validation message displayed
