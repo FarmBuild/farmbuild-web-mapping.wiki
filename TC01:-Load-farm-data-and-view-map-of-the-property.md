@@ -28,5 +28,7 @@ Select "Load Farm Data". Upload JSON file
 _**Expected Result:**_
 
 1- Susan's farm data block loaded into the map display 
-2- Farm is centred and view is zoomed to the farm's boundary, displaying paddocks. 
+
+2- Farm is centred and view is zoomed to the farm's boundary, displaying paddocks.
+ 
 3- Edit options available within drop down- farm boundaries and paddocks or none options
