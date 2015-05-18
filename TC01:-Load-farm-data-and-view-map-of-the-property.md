@@ -13,14 +13,20 @@ JSON file exists containing Susan's Farm data
 **Steps to Complete:**
 
 _**Step 1:**_ 
-
-Upload JSON file
+Open the web mapping URL within a web browser
 
 _**Expected Result:**_
 
+1- On initial load the map is zoomed out to Victoria
 
+2- Dialog displayed to create new farm or load existing
 
 _**Step 2:**_ 
 
+Select "Load Farm Data". Upload JSON file
+
 _**Expected Result:**_
 
+1- Susan's farm data block loaded into the map display 
+2- Farm is centred and view is zoomed to the farm's boundary, displaying paddocks. 
+3- Edit options available within drop down- farm boundaries and paddocks or none options
