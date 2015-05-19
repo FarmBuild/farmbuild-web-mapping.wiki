@@ -29,6 +29,7 @@ Select "Create new farm"
 _**Expected Result:**_
 
 1- Address search field displayed
+
 2- No options list for "boundaries" and "paddocks" displayed
 
 _**Step 3:**_
