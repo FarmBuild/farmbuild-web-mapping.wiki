@@ -4,15 +4,15 @@ _**Environment:**_
 
 QA Test environment, Existing calculator environment
 
-_**Description: **_
+_**Description:**_
 
 Successfully search an address and define the farm boundaries and its paddocks using the available toolbar options.
 
-_**Pre-Condition: **_
+_**Pre-Condition:**_
 
 _**Steps to Complete:**_
 
-_**Step 1: **_
+_**Step 1:**_
 
 Open the web mapping URL within a web browser
 
@@ -38,3 +38,18 @@ Using the search address field, enter the address "xxx"
 _**Expected Result:**_
 
 1- Search addressed displayed on map
+
+2- Tool bar available with the options to:
+* Pan
+* Zoom
+* Measure
+* Add paddock
+* Delete paddock
+
+_**Step 4:**_
+
+Define farm boundary by drawing a polygon and snapping
+
+_**Expected Result:**_
+
+1- Successfully drawn boundary
