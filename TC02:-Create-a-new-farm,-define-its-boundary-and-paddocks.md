@@ -53,3 +53,14 @@ Define farm boundary by drawing a polygon and snapping
 _**Expected Result:**_
 
 1- Successfully drawn boundary
+
+2- Option to apply or cancel the change appears
+
+_**Step 5:**_
+
+"Cancel" the drawn boundary
+
+_**Expected Result:**_
+
+1- Map view is reloaded with the boundary removed
+
