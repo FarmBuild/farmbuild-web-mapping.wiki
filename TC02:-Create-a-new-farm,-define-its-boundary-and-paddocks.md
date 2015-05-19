@@ -33,7 +33,7 @@ _**Expected Result:**_
 
 _**Step 3:**_
 
-Using the search address field, enter the address "xxx"
+Using the search address field, enter the address "145 Inverness Road, Katandra West, Victoria"
 
 _**Expected Result:**_
 
