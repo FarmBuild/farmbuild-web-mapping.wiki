@@ -1,37 +1,40 @@
-Summary: Create a new farm with boundaries and paddocks
+_**Summary:**_ Create a new farm with boundaries and paddocks
 
-Environment: QA Test environment, Existing calculator environment
+_**Environment:**_
 
-Description: Successfully search an address and define the farm boundaries and its paddocks using the available toolbar options.
+QA Test environment, Existing calculator environment
 
-Pre-Condition: 
+_**Description: **_
 
-Steps to Complete:
+Successfully search an address and define the farm boundaries and its paddocks using the available toolbar options.
 
-Step 1: Open the web mapping URL within a web browser. Select "New 
+_**Pre-Condition: **_
 
-Expected Result:
+_**Steps to Complete:**_
+
+_**Step 1: **_
+
+Open the web mapping URL within a web browser
+
+_**Expected Result:**_
 
 1- On initial load the map is zoomed out to Victoria
 
 2- Dialog displayed to create new farm or load existing
 
-Step 2:
+_**Step 2:**_
 
-Select "Load Farm Data". Upload JSON file
+Select "Create new farm"
 
-Expected Result:
+_**Expected Result:**_
 
-1- Susan's farm data block loaded into the map display
+1- Address search field displayed
+2- No options list for "boundaries" and "paddocks" displayed
 
-2- Farm is centred and view is zoomed to the farm's boundary, displaying paddocks.
+_**Step 3:**_
 
-3- Edit options available within drop down- farm boundaries and paddocks or none options
+Using the search address field, enter the address "xxx"
 
-Step 3:
+_**Expected Result:**_
 
-Attempt to upload an invalid file
-
-Expected Result:
-
-1- Validation message displayed
+1- Search addressed displayed on map
