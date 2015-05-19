@@ -88,7 +88,7 @@ _**Expected Result:**_
 
 3- Option to apply or cancel the change appears
 
-_**Step 5:**_
+_**Step 8:**_
 
 "Cancel" the drawn paddocks
 
@@ -97,7 +97,7 @@ _**Expected Result:**_
 1- Map view is reloaded with the paddocks removed
 
 
-_**Step 7:**_
+_**Step 9:**_
 
 Define paddocks within the farm boundary
 
@@ -110,6 +110,29 @@ _**Expected Result:**_
 3- Option to apply or cancel the change appears
 
 
-_**Step 8:**_
+_**Step 10:**_
 
 "Apply" the drawn paddocks
+
+_**Expected Result:**_
+
+1- Paddocks displayed within the farm boundary
+
+
+_**Step 11:**_
+
+Leave the "Farm Name" field blank and "Apply"
+
+_**Expected Result:**_
+
+1- Validation message displayed
+
+
+_**Step 12:**_
+
+Enter farm name - "Test" and "Apply"
+
+_**Expected Result:**_
+
+1- Name successfully saved and displayed 
+
