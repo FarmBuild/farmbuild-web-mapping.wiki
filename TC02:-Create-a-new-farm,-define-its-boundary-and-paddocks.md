@@ -39,7 +39,9 @@ _**Expected Result:**_
 
 1- Search addressed displayed on map
 
-2- Tool bar available with the options to:
+2- Ability to enter a name for the farm
+
+3- Tool bar available with the options to:
 * Pan
 * Zoom
 * Measure
@@ -64,3 +66,50 @@ _**Expected Result:**_
 
 1- Map view is reloaded with the boundary removed
 
+_**Step 6:**_
+
+Define farm boundary by drawing a polygon and snapping
+
+_**Expected Result:**_
+
+1- Successfully drawn boundary
+
+2- Option to apply or cancel the change appears
+
+_**Step 7:**_
+
+Define paddocks within the farm boundary
+
+_**Expected Result:**_
+
+1- Paddocks successfully displayed
+
+2- Paddocks displayed with different colour compared to boundary 
+
+3- Option to apply or cancel the change appears
+
+_**Step 5:**_
+
+"Cancel" the drawn paddocks
+
+_**Expected Result:**_
+
+1- Map view is reloaded with the paddocks removed
+
+
+_**Step 7:**_
+
+Define paddocks within the farm boundary
+
+_**Expected Result:**_
+
+1- Paddocks successfully displayed
+
+2- Paddocks displayed with different colour compared to boundary 
+
+3- Option to apply or cancel the change appears
+
+
+_**Step 8:**_
+
+"Apply" the drawn paddocks
