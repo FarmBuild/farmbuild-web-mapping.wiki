@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Mapping a Farm](#mapping-a-farm)
+- [Introduction](#introduction)
+- [Driver for the Research](#driver-for-the-research)
+- [Research Focus](#research-focus)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Mapping a Farm
 * Introduction to the Farmweb project
 * Focus and objectives of the research
